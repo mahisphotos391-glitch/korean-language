@@ -252,6 +252,7 @@ function vProg(){const w=h("div","kv"),P=PG(),d=CC(),g=P.goal,st=K.streak();
   const rt=h("div","");rt.style.flex="1";rt.append(h("h3","","🎯 "+tx("প্রতিদিনের লক্ষ্য","Daily goal")),h("div","kcnt",tx("প্রতিদিন কয়টি অনুশীলন?","Exercises per day?")));
   const gp=h("div","gp");[10,20,30,50].forEach(v=>{const b=h("button",v===g?"on":"",N(v));b.onclick=()=>{K.PG.goal=v;K.saveP();K.rerender()};gp.append(b)});rt.append(gp);rg.append(rt);a.append(rg);
   const mins=Math.round((d.s||0)/60);a.append(h("div","stt",h("div","",h("b","","🔥 "+N(st)),h("small","",tx("দিনের ধারা","day streak"))),h("div","",h("b","","⭐ "+N(P.xp)),h("small","XP","XP")),h("div","",h("b","","⏱ "+N(mins)),h("small","",tx("মিনিট আজ","min today")))));w.append(a);
+  w.append(h("div","krow",btn("kbtn alt sm","⏰ "+tx("রিমাইন্ডার ও উইজেট সেট করুন","Set reminders & widget"),()=>K.reminders()),btn("kbtn alt sm","⚡ "+tx("দ্রুত অনুশীলন","Quick practice"),()=>{location.hash="#/widget"})));
   const rc=recommend();const rb=h("button","lrow");gset(rb,["#7c5cfc","#ec4899"]);rb.append(h("span","n",rc.e),h("b","",tx("প্রস্তাবিত: ","Recommended: ")+rc.t));rb.onclick=rc.f;w.append(rb);
   /* last 7 days */
   const wk=h("div","kbx",h("h3","","📅 "+tx("গত ৭ দিন","Last 7 days"))),bars=h("div","wk");const days=[];for(let i=6;i>=0;i--){const x=new Date();x.setDate(x.getDate()-i);days.push(x)}
@@ -272,8 +273,9 @@ function vProg(){const w=h("div","kv"),P=PG(),d=CC(),g=P.goal,st=K.streak();
   return w}
 
 /* ---------- router + nav ---------- */
-const VIEWS={phr:vPhr,learn:vLearn,alpha:vAlpha,gram:vGram,speak:vSpeak,listen:vListen,read:vRead,prog:vProg};
-const NAVMAP={tr:"tr",phr:"phr",learn:"learn",alpha:"learn",gram:"learn",speak:"learn",listen:"learn",read:"learn",prog:"prog"};
+K.ring=ring;K.recommend=recommend;
+const VIEWS={widget:()=>K.vWidget(),phr:vPhr,learn:vLearn,alpha:vAlpha,gram:vGram,speak:vSpeak,listen:vListen,read:vRead,prog:vProg};
+const NAVMAP={widget:"prog",tr:"tr",phr:"phr",learn:"learn",alpha:"learn",gram:"learn",speak:"learn",listen:"learn",read:"learn",prog:"prog"};
 const nav=h("nav","nav");nav.setAttribute("aria-label","Main");
 [["tr","🌐",["অনুবাদ","Translate"]],["phr","💬",["বাক্যাংশ","Phrases"]],["learn","🎓",["শিখুন","Learn"]],["prog","📊",["অগ্রগতি","Progress"]]].forEach(n=>{const b=h("button","nv",h("i","",n[1]),T(n[2]));b.dataset.v=n[0];b.onclick=()=>{location.hash="#/"+n[0]};nav.append(b)});
 document.body.append(nav);
@@ -287,5 +289,5 @@ K.rerender=()=>render(true);
 window.addEventListener("hashchange",()=>render(false));
 render(false);
 /* study time (approximate) */
-setInterval(()=>{if(document.hidden)return;const v=R()[0];if(!v||v==="tr"||v==="phr"||v==="prog")return;K.dayRec(K.today()).s+=15;K.saveP()},15000);
+setInterval(()=>{if(document.hidden)return;const v=R()[0];if(!v||v==="tr"||v==="phr"||v==="prog"||v==="widget")return;K.dayRec(K.today()).s+=15;K.saveP()},15000);
 })();

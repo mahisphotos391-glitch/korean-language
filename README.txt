@@ -1,4 +1,4 @@
-কোরিয়ান অনুবাদক ও অভিধান — Korean/Bangla/English translator app (PWA) — Korean 1.1
+কোরিয়ান অনুবাদক ও অভিধান — Korean/Bangla/English translator app (PWA) — Korean 1.2
 
 HOW TO PUT IT ON YOUR ANDROID PHONE
 1. Upload this whole folder (keep all files together) to any free static host:
@@ -37,4 +37,17 @@ NEW IN KOREAN 1.1
   * Reading: word drills (from the built-in dictionary) and 9 graded passages with pronunciation, translation and quizzes.
 - Progress tab: daily goal, streak, XP, 7-day activity, skill-wise accuracy, weak-area detection with one-tap practice, and a review of your mistakes.
 - Speech playback needs a Korean voice on the phone (Android: Settings > Text-to-speech). Speaking practice needs Chrome with microphone permission and internet.
-- Note: when you update, the app refreshes itself the next time you open it (the cache name in sw.js is now kbt-v6).
+- Note: when you update, the app refreshes itself the next time you open it (the cache name in sw.js is now kbt-v7).
+
+NEW IN KOREAN 1.2 — ALARMS, LEARNING TIME & WIDGET
+Open: ⋮ > Settings > "Alarms, reminders & widget" (also a button on the Progress tab).
+- Notifications permission: tap "Allow notifications" — the phone asks once. If you ever tap Block, turn it back on in phone Settings > Apps > Chrome (or this app) > Notifications.
+- Learning targets: study minutes per day (10/15/30/45/60) and exercises per day.
+- Learning times & alarms: add up to 8 reminders. Each has a time, the days of the week, and an optional note. A reminder shows as a notification; tapping it (or "Practice") opens the quick-practice page. "Skip if today's goal is done" avoids nagging after you finished.
+- 📱 Phone alarm: opens the phone's Clock app with the time and note filled in (Android). Pick the repeat days there. This is the most reliable alarm — it rings even if the app is closed.
+- 📅 Add to phone calendar: downloads a repeating .ics event with an alarm; open the file to add it to your calendar.
+- Home-screen widget: a web app cannot create a real Android widget, so there are three close options:
+  1. "Progress card in notifications" — today's goal, streak and a Practice button, kept in the notification shade.
+  2. "Badge on the app icon" — shows how many exercises are left today (some phones).
+  3. Quick-practice page (#/widget) — progress ring, study time, next reminder and one-tap practice buttons. Long-press the app icon on the home screen and drag the "Quick practice" shortcut onto the home screen to get it as its own icon (the shortcut can take a day to appear, or reinstall the app).
+- Honest limits: reminder notifications are sent by the app itself, so they work while the app is open or was used recently. Phones may pause web apps in the background; Chrome on Android also tries a periodic background check when allowed, but it is not guaranteed on time. For an alarm that must always ring, use Phone alarm or the calendar option.

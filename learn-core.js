@@ -1,4 +1,4 @@
-/* Korean 1.1 — core: helpers, storage, speech, romanizer, scoring, quiz engine, share, backup, settings */
+/* Korean 1.2 — core: helpers, storage, speech, romanizer, scoring, quiz engine, share, backup, settings */
 (function(){
 "use strict";
 const EN=window.LANG==="en";
@@ -238,11 +238,14 @@ KL.settings=()=>{
   const kf=lsGet2("kbt-kf")||"std";
   grp("가 "+tx("কোরিয়ান লেখার ফন্ট","Korean font style"),Object.keys(KFS).map(id=>[id,T(KFS[id][1]),"font-family:"+KFS[id][0]]),KFS[kf]?kf:"std",id=>KL.applyKF(id));
   B.append(h("h4","","🎨 "+tx("থিম","Theme")),KL.btn("kbtn alt","🎨 "+tx("থিম বদলান","Change theme"),()=>ovOpen("tv")));
+  B.append(h("h4","","⏰ "+tx("রিমাইন্ডার ও শেখার সময়","Reminders & learning time")),
+    h("div","kcnt",tx("শেখার সময় ঠিক করুন, ফোনের অনুমতি নিয়ে অ্যালার্ম/রিমাইন্ডার সেট করুন, এবং হোম স্ক্রিনের জন্য অগ্রগতি উইজেট চালু করুন।","Set your learning time, allow phone notifications for alarms/reminders, and turn on the progress widget for your home screen.")),
+    KL.btn("kbtn","⏰ "+tx("অ্যালার্ম, রিমাইন্ডার ও উইজেট","Alarms, reminders & widget"),()=>{if(KL.reminders)KL.reminders()}));
   B.append(h("h4","","💾 "+tx("ব্যাকআপ ও রিস্টোর","Backup & restore")),
     h("div","kcnt",tx("সেভ করা অনুবাদ, ইতিহাস ও শেখার অগ্রগতি একটি ফাইলে রাখুন, বা ফাইল থেকে ফিরিয়ে আনুন।","Keep your saved translations, history and learning progress in one file, or restore from a file.")));
   const r=h("div","krow");r.append(KL.btn("kbtn","⬇ "+tx("সম্পূর্ণ ব্যাকআপ","Full backup"),()=>KL.exportJson(true)),KL.btn("kbtn alt","⬆ "+tx("ফাইল থেকে ফেরান","Restore from file"),KL.pickImport));B.append(r);
   B.append(h("h4","","📚 "+tx("শেখার অগ্রগতি","Learning progress")),KL.btn("kbtn alt","🗑 "+tx("অগ্রগতি রিসেট","Reset progress"),()=>{if(confirm(tx("সব শেখার অগ্রগতি মুছে ফেলবেন? সেভ করা অনুবাদ থাকবে।","Erase all learning progress? Saved translations stay."))){KL.resetP();toast(tx("রিসেট হয়েছে","Progress reset"));if(KL.rerender)KL.rerender()}}));
-  B.append(h("div","nt","Korean 1.1"));
+  B.append(h("div","nt","Korean 1.2"));
   ovOpen("stv")};
 
 })();
