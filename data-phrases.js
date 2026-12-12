@@ -1,0 +1,117 @@
+/* Phrasebook: topics -> phrases [korean, bangla, english] */
+window.PHR=[
+{id:"greet",e:"👋",c:["#a855f7","#7e22ce"],n:["অভিবাদন","Greetings"],p:[
+["안녕하세요.","হ্যালো / আসসালামু আলাইকুম (ভদ্র অভিবাদন)","Hello (polite)"],
+["안녕!","হাই! (বন্ধুদের সাথে)","Hi! (casual)"],
+["좋은 아침이에요.","শুভ সকাল","Good morning"],
+["안녕히 주무세요.","শুভ রাত্রি","Good night"],
+["잘 지내세요?","কেমন আছেন?","How are you?"],
+["잘 지내요.","ভালো আছি","I'm doing well"],
+["오랜만이에요.","অনেক দিন পর দেখা","Long time no see"],
+["안녕히 가세요.","আসুন (যে চলে যাচ্ছে তাকে)","Goodbye (to the one leaving)"],
+["안녕히 계세요.","আসি (যে থেকে যাচ্ছে তাকে)","Goodbye (to the one staying)"],
+["내일 만나요.","কাল দেখা হবে","See you tomorrow"]
+]},
+{id:"intro",e:"🙋",c:["#ec4899","#be185d"],n:["পরিচয়","Introductions"],p:[
+["만나서 반갑습니다.","আপনার সাথে দেখা হয়ে ভালো লাগল","Nice to meet you"],
+["제 이름은 라힘입니다.","আমার নাম রহিম (নিজের নাম বসান)","My name is Rahim (put your own name)"],
+["저는 방글라데시 사람이에요.","আমি বাংলাদেশি","I am Bangladeshi"],
+["저는 학생이에요.","আমি ছাত্র/ছাত্রী","I am a student"],
+["저는 스물다섯 살이에요.","আমার বয়স ২৫ বছর","I am 25 years old"],
+["어디에서 왔어요?","আপনি কোথা থেকে এসেছেন?","Where are you from?"],
+["무슨 일을 하세요?","আপনি কী কাজ করেন?","What do you do for work?"],
+["한국어를 공부하고 있어요.","আমি কোরিয়ান ভাষা শিখছি","I am studying Korean"],
+["한국어를 조금 해요.","আমি অল্প কোরিয়ান বলতে পারি","I speak a little Korean"],
+["잘 부탁드립니다.","আপনার সহযোগিতা কামনা করি","Please take care of me / I look forward to working with you"]
+]},
+{id:"polite",e:"🙏",c:["#f59e0b","#b45309"],n:["ভদ্রতা ও ধন্যবাদ","Polite Words"],p:[
+["감사합니다.","ধন্যবাদ","Thank you"],
+["고맙습니다.","ধন্যবাদ (কৃতজ্ঞতার সাথে)","Thank you (native Korean word)"],
+["천만에요.","কিছু না / স্বাগতম","You're welcome"],
+["죄송합니다.","আমি দুঃখিত (আনুষ্ঠানিক)","I'm sorry (formal)"],
+["괜찮아요.","ঠিক আছে / সমস্যা নেই","It's okay"],
+["실례합니다.","মাফ করবেন","Excuse me"],
+["잠시만요.","এক মিনিট দাঁড়ান","Just a moment"],
+["천천히 말씀해 주세요.","দয়া করে আস্তে বলুন","Please speak slowly"],
+["다시 한번 말씀해 주세요.","দয়া করে আরেকবার বলুন","Please say it once more"],
+["모르겠어요.","আমি জানি না / বুঝতে পারছি না","I don't know / I don't understand"]
+]},
+{id:"shop",e:"🛍️",c:["#f97316","#dc2626"],n:["কেনাকাটা","Shopping"],p:[
+["이거 얼마예요?","এটা কত টাকা?","How much is this?"],
+["너무 비싸요.","অনেক দামি","It's too expensive"],
+["깎아 주세요.","একটু দাম কমিয়ে দিন","Please give me a discount"],
+["이거 주세요.","এটা দিন","I'll take this one"],
+["다른 색 있어요?","অন্য রং আছে?","Do you have another color?"],
+["더 큰 사이즈 있어요?","আরও বড় সাইজ আছে?","Do you have a bigger size?"],
+["입어 봐도 돼요?","পরে দেখতে পারি?","Can I try it on?"],
+["그냥 구경하는 거예요.","শুধু দেখছি","I'm just looking"],
+["카드로 계산할게요.","কার্ডে পেমেন্ট করব","I'll pay by card"],
+["현금으로 할게요.","নগদে দেব","I'll pay in cash"],
+["영수증 주세요.","রসিদ দিন","A receipt, please"]
+]},
+{id:"food",e:"🍜",c:["#ef4444","#9f1239"],n:["রেস্টুরেন্ট ও খাবার","Restaurant & Food"],p:[
+["메뉴판 주세요.","মেনু দিন","Menu, please"],
+["이거 하나 주세요.","এটা একটা দিন","One of this, please"],
+["물 좀 주세요.","একটু পানি দিন","Some water, please"],
+["맛있어요.","সুস্বাদু","It's delicious"],
+["안 맵게 해 주세요.","ঝাল ছাড়া করে দিন","Please make it not spicy"],
+["저는 돼지고기를 안 먹어요.","আমি শুকরের মাংস খাই না","I don't eat pork"],
+["채식 메뉴 있어요?","নিরামিষ মেনু আছে?","Do you have a vegetarian menu?"],
+["포장해 주세요.","প্যাক করে দিন","Takeout, please"],
+["계산해 주세요.","বিল দিন","The bill, please"],
+["잘 먹겠습니다.","(খাওয়ার আগে) কৃতজ্ঞতার সাথে খাব","Thank you for the meal (before eating)"],
+["잘 먹었습니다.","(খাওয়ার পর) খুব ভালো খেলাম","Thank you for the meal (after eating)"]
+]},
+{id:"travel",e:"🚇",c:["#0d9488","#0369a1"],n:["ভ্রমণ ও দিকনির্দেশ","Travel & Directions"],p:[
+["지하철역이 어디에 있어요?","মেট্রো স্টেশন কোথায়?","Where is the subway station?"],
+["화장실이 어디예요?","টয়লেট কোথায়?","Where is the restroom?"],
+["이 버스 서울역에 가요?","এই বাস কি সিউল স্টেশনে যায়?","Does this bus go to Seoul Station?"],
+["여기에서 얼마나 걸려요?","এখান থেকে কতক্ষণ লাগে?","How long does it take from here?"],
+["택시를 불러 주세요.","একটি ট্যাক্সি ডেকে দিন","Please call a taxi"],
+["공항에 가 주세요.","এয়ারপোর্টে যান","Please go to the airport"],
+["여기에서 세워 주세요.","এখানে থামান","Please stop here"],
+["표 한 장 주세요.","একটি টিকিট দিন","One ticket, please"],
+["길을 잃었어요.","আমি পথ হারিয়েছি","I'm lost"],
+["직진하세요.","সোজা যান","Go straight"],
+["오른쪽으로 가세요.","ডানদিকে যান","Go to the right"],
+["환승은 어디에서 해요?","কোথায় ট্রেন/লাইন বদলাব?","Where do I transfer?"]
+]},
+{id:"hotel",e:"🏨",c:["#3b82f6","#4f46e5"],n:["হোটেল ও টাকা","Hotel & Money"],p:[
+["예약했어요.","আমি বুকিং করেছি","I have a reservation"],
+["체크인 하고 싶어요.","চেক-ইন করতে চাই","I'd like to check in"],
+["체크아웃은 몇 시예요?","চেক-আউট কখন?","What time is check-out?"],
+["와이파이 비밀번호가 뭐예요?","ওয়াইফাই পাসওয়ার্ড কী?","What is the Wi-Fi password?"],
+["방을 바꿔 주세요.","রুম বদলে দিন","Please change my room"],
+["수건 좀 더 주세요.","আরও তোয়ালে দিন","More towels, please"],
+["짐을 맡길 수 있어요?","ব্যাগ রাখা যাবে?","Can I leave my luggage?"],
+["환전하고 싶어요.","টাকা বদলাতে চাই","I want to exchange money"],
+["근처에 은행이 있어요?","কাছে কোনো ব্যাংক আছে?","Is there a bank nearby?"]
+]},
+{id:"health",e:"🚑",c:["#dc2626","#7f1d1d"],n:["জরুরি ও স্বাস্থ্য","Emergency & Health"],p:[
+["도와주세요!","সাহায্য করুন!","Help!"],
+["경찰을 불러 주세요.","পুলিশ ডাকুন","Please call the police"],
+["구급차를 불러 주세요.","অ্যাম্বুলেন্স ডাকুন","Please call an ambulance"],
+["아파요.","আমার ব্যথা করছে","It hurts"],
+["머리가 아파요.","আমার মাথা ব্যথা করছে","I have a headache"],
+["배가 아파요.","আমার পেট ব্যথা করছে","I have a stomachache"],
+["열이 나요.","আমার জ্বর আছে","I have a fever"],
+["병원이 어디예요?","হাসপাতাল কোথায়?","Where is the hospital?"],
+["약국이 어디예요?","ফার্মেসি কোথায়?","Where is the pharmacy?"],
+["알레르기가 있어요.","আমার অ্যালার্জি আছে","I have an allergy"],
+["여권을 잃어버렸어요.","আমি পাসপোর্ট হারিয়ে ফেলেছি","I lost my passport"],
+["영어 하시는 분 계세요?","ইংরেজি বলতে পারেন এমন কেউ আছেন?","Does anyone speak English?"]
+]},
+{id:"daily",e:"💬",c:["#16a34a","#047857"],n:["দৈনন্দিন কথা","Everyday Talk"],p:[
+["뭐 해요?","কী করছ/করছেন?","What are you doing?"],
+["배고파요.","আমার ক্ষুধা পেয়েছে","I'm hungry"],
+["피곤해요.","আমি ক্লান্ত","I'm tired"],
+["행복해요.","আমি খুশি","I'm happy"],
+["보고 싶어요.","তোমাকে মিস করছি","I miss you"],
+["사랑해요.","ভালোবাসি","I love you"],
+["몇 시예요?","কয়টা বাজে?","What time is it?"],
+["오늘 날씨가 좋아요.","আজ আবহাওয়া ভালো","The weather is nice today"],
+["같이 가요.","চলুন একসাথে যাই","Let's go together"],
+["한국 음식을 좋아해요.","আমি কোরিয়ান খাবার পছন্দ করি","I like Korean food"],
+["화이팅!","এগিয়ে যাও! / পারবে তুমি!","You can do it! (Fighting!)"]
+]}
+];
