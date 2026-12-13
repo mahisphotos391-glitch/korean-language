@@ -1,4 +1,4 @@
-const V="kbt-v7",SHELL=["./","index.html","learn.css","data-phrases.js","data-grammar.js","data-learn.js","learn-core.js","learn-gen.js","learn-remind.js","learn-views.js","manifest.webmanifest","icon-192.png","icon-512.png"];
+const V="kbt-v8",SHELL=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!=="kbt-data").map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{

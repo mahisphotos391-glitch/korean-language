@@ -1,4 +1,4 @@
-কোরিয়ান অনুবাদক ও অভিধান — Korean/Bangla/English translator app (PWA) — Korean 1.2
+কোরিয়ান অনুবাদক ও অভিধান — Korean/Bangla/English translator app (PWA) — Korean 1.3
 
 HOW TO PUT IT ON YOUR ANDROID PHONE
 1. Upload this whole folder (keep all files together) to any free static host:
@@ -37,7 +37,7 @@ NEW IN KOREAN 1.1
   * Reading: word drills (from the built-in dictionary) and 9 graded passages with pronunciation, translation and quizzes.
 - Progress tab: daily goal, streak, XP, 7-day activity, skill-wise accuracy, weak-area detection with one-tap practice, and a review of your mistakes.
 - Speech playback needs a Korean voice on the phone (Android: Settings > Text-to-speech). Speaking practice needs Chrome with microphone permission and internet.
-- Note: when you update, the app refreshes itself the next time you open it (the cache name in sw.js is now kbt-v7).
+- Note: when you update, the app refreshes itself the next time you open it (the cache name in sw.js is now kbt-v8).
 
 NEW IN KOREAN 1.2 — ALARMS, LEARNING TIME & WIDGET
 Open: ⋮ > Settings > "Alarms, reminders & widget" (also a button on the Progress tab).
@@ -51,3 +51,6 @@ Open: ⋮ > Settings > "Alarms, reminders & widget" (also a button on the Progre
   2. "Badge on the app icon" — shows how many exercises are left today (some phones).
   3. Quick-practice page (#/widget) — progress ring, study time, next reminder and one-tap practice buttons. Long-press the app icon on the home screen and drag the "Quick practice" shortcut onto the home screen to get it as its own icon (the shortcut can take a day to appear, or reinstall the app).
 - Honest limits: reminder notifications are sent by the app itself, so they work while the app is open or was used recently. Phones may pause web apps in the background; Chrome on Android also tries a periodic background check when allowed, but it is not guaranteed on time. For an alarm that must always ring, use Phone alarm or the calendar option.
+
+KOREAN 1.3 PACKAGE
+Files: index.html (the whole app, one file), sw.js, manifest.webmanifest, icon-192.png, icon-512.png. Upload all of them to the root of your GitHub Pages repository, replacing the old files. The old separate files (learn.css, data-*.js, learn-*.js) are no longer needed because 1.3 has them built into index.html; you can delete them from the repository.
