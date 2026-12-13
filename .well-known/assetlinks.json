@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.koreanbymahi391_glitch.twa",
+        "sha256_cert_fingerprints": ["6C:53:D0:82:32:DC:D3:05:34:E5:37:47:22:48:04:D3:78:FC:14:E5:BD:F5:08:94:E0:D7:EB:24:75:DE:17:72"]
+      }
+    }]
